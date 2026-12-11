@@ -1,0 +1,342 @@
+
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #333;
+    transition: 0.3s;
+}
+
+/* Header */
+.header {
+    background: #263b70;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.header h1 {
+    margin-bottom: 7px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.header button {
+    background: white;
+    color: #263b70;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Main Container */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Summary Cards */
+.summary-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    border-left: 5px solid #405db5;
+}
+
+.summary-card h3 {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.summary-card p {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.income-card {
+    border-color: #16a36a;
+}
+
+.income-card p {
+    color: #16a36a;
+}
+
+.expense-card {
+    border-color: #e74c3c;
+}
+
+.expense-card p {
+    color: #e74c3c;
+}
+
+.balance-card {
+    border-color: #405db5;
+}
+
+.balance-card p {
+    color: #405db5;
+}
+
+/* Form Section */
+.form-section,
+.category-section,
+.history-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #263b70;
+    margin-bottom: 20px;
+}
+
+/* Form Grid */
+#transactionForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #667eea;
+    border-color: #405db5;
+}
+
+.add-btn {
+    grid-column: 1 / -1;
+    background: #405db5;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.add-btn:hover {
+    background: #263b70;
+}
+
+#errorMessage {
+    grid-column: 1 / -1;
+    color: #d93025;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Category Summary */
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.category-item {
+    background: #f3f5fa;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.category-item strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.category-item span {
+    color: #405db5;
+    font-weight: bold;
+}
+
+/* Transaction Table */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th,
+td {
+    padding: 14px 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #f3f5fa;
+    color: #263b70;
+}
+
+.income-text {
+    color: #16a36a;
+    font-weight: bold;
+}
+
+.expense-text {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.delete-btn {
+    background: #e74c3c;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+}
+
+#emptyMessage {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* Dark Mode */
+body.dark {
+    background: #171c2b;
+    color: #eee;
+}
+
+body.dark .summary-card,
+body.dark .form-section,
+body.dark .category-section,
+body.dark .history-section {
+    background: #252d40;
+    color: white;
+}
+
+body.dark h2,
+body.dark .summary-card h3 {
+    color: #eee;
+}
+
+body.dark input,
+body.dark select {
+    background: #171c2b;
+    color: white;
+    border-color: #555;
+}
+
+body.dark th {
+    background: #35415b;
+    color: white;
+}
+
+body.dark td {
+    border-color: #45506a;
+}
+
+body.dark .category-item {
+    background: #35415b;
+}
+
+body.dark footer {
+    color: #bbb;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .summary-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .summary-section {
+        grid-template-columns: 1fr;
+    }
+
+    #transactionForm {
+        grid-template-columns: 1fr;
+    }
+
+    .category-list {
+        grid-template-columns: 1fr;
+    }
+
+    .header-actions {
+        flex-wrap: wrap;
+    }
+
+    .container {
+        padding: 0 12px;
+    }
+
+    .form-section,
+    .category-section,
+    .history-section {
+        padding: 18px;
+    }
+}
